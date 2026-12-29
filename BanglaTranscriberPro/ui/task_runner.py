@@ -50,9 +50,10 @@ class TaskRunnerMixin:
                         self._download_dialog.update_progress(fraction, message)
                 elif kind == "segment":
                     current = self.transcript_box.get("1.0", "end-1c")
-                    if current.startswith("Your transcript will appear here"):
+                    if self._replace_transcript or current.startswith("Your transcript will appear here"):
                         self.transcript_box.delete("1.0", "end")
                         current = ""
+                        self._replace_transcript = False
                     self.transcript_box.insert("end", ("\n" if current else "") + str(payload))
                     self.transcript_box.see("end")
                 elif kind == "transcription_done":

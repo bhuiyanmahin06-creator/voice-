@@ -110,6 +110,7 @@ if ctk is not None:
             else:
                 self._initialize_security_services()
 
+            self._replace_transcript = False
             self._build_layout()
             if not self._security_ready:
                 self.transcribe_button.configure(state="disabled")

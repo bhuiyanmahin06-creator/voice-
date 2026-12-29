@@ -24,6 +24,7 @@ class TranscriptionMixin:
             messagebox.showwarning("No model available", "Add a model compatible with the selected language.", parent=self)
             return
         self.latest_result = None
+        self._replace_transcript = True
         try:
             spec = self.manager.registry.get(model_id)
             backend = self.manager.backends.get(spec.backend)
