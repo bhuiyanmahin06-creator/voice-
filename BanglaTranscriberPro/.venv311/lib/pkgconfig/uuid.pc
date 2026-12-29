@@ -1,0 +1,11 @@
+prefix=/workspaces/voice-/BanglaTranscriberPro/.venv311
+exec_prefix=/workspaces/voice-/BanglaTranscriberPro/.venv311
+libdir=/workspaces/voice-/BanglaTranscriberPro/.venv311/lib
+includedir=/workspaces/voice-/BanglaTranscriberPro/.venv311/include
+
+Name: uuid
+Description: Universally unique id library
+Version: 2.32.1
+Requires:
+Cflags: -I${includedir}/uuid
+Libs: -L${libdir} -luuid
