@@ -170,7 +170,7 @@ def main() -> int:
             repo_id="Systran/faster-whisper-base.en",
             revision=None,
             local_dir="real-test-base.en",
-            backend_options={"vad_filter": False},
+            backend_options={"vad_filter": True},
         )
         manager.registry.get_for_language = lambda *_args, **_kwargs: spec
 
